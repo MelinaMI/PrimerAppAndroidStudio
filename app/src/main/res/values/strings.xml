@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Dividamos</string>
+
+    <string name="titulo">Divisor de gastos</string>
+    <string name="totalInputLayout">Monto total del gasto</string>
+    <string name="cantidadInputLayout">¿Entre cuántos dividimos?</string>
+    <string name="btnCalcular">Calcular</string>
+    <string name="tituloDetalle">Resultado</string>
+    <string name="btnVolver">Volver</string>
+    <string name="subtitulo">Así se divide el gasto</string>
+    <string name="tituloResultado">Cada uno paga</string>
+    <string name="textResultado">$0.00</string>
+    <string name="textDetalle">Dividido entre X personas</string>
+
+
+
+</resources>
